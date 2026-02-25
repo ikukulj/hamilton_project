@@ -1,5 +1,5 @@
 function clickButon(){
-    const anwers = [
+    const answers = [
         "SATISFIED",
         "BURN",
         "NONESTOP",
@@ -11,6 +11,7 @@ function clickButon(){
         "GUNS AND SHIPS",
         ];
        
-         const numeroAleatorio=Math.floor(Math.random()*answer.length);
-         document.getElementById("answer").textContent=answer[numeroAleatorio];
+         const numeroAleatorio=Math.floor(Math.random()*answers.length);
+         document.getElementById("answer").textContent=answers[numeroAleatorio];
+
          }
