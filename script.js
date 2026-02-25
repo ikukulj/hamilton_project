@@ -13,6 +13,5 @@ function clickButton(){
        
          const numeroAleatorio=Math.floor(Math.random()*answers.length);
          document.getElementById("answer").textContent=answers[numeroAleatorio];
-
          }
 
