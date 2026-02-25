@@ -1,4 +1,4 @@
-function clickButon(){
+function clickButton(){
     const answers = [
         "SATISFIED",
         "BURN",
@@ -15,3 +15,4 @@ function clickButon(){
          document.getElementById("answer").textContent=answers[numeroAleatorio];
 
          }
+
