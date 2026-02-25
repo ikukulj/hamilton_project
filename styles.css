@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(17, 122, 122);
+    height: 120vh;
+    display:block;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    font-family: cursive;
+
+}
